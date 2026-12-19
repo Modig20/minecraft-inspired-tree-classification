@@ -1,0 +1,17 @@
+{
+  "check_name": "Synthetic Orientation Pattern Sanity Check (Pure NumPy HOG + k-NN)",
+  "patterns": [
+    "Vertical",
+    "Horizontal",
+    "Diagonal",
+    "Crosshatch"
+  ],
+  "k": 3,
+  "train_samples": 24,
+  "test_samples": 16,
+  "feature_vector_length": 8100,
+  "exact_match_accuracy": 1.0,
+  "macro_f1": 1.0,
+  "passed": true,
+  "figure": "results\\classical_sanity_check.png"
+}
